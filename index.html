@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cape Bird Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cape Bird Monitoring</h1>
+    <p>Citizen Science Data Dashboard</p>
+</header>
+
+<main>
+
+    <section class="summary">
+        <div class="card">
+            <h3>Total Observations</h3>
+            <p id="totalRecords">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Birds</h3>
+            <p id="totalBirds">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Unique Species</h3>
+            <p id="totalSpecies">0</p>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Add Observation</h2>
+
+        <form id="observationForm">
+            <label>Species name</label>
+            <input type="text" id="species" required>
+
+            <label>Observation site</label>
+            <input type="text" id="site" required>
+
+            <label>Observation date</label>
+            <input type="date" id="date" required>
+
+            <label>Bird count</label>
+            <input type="number" id="count" min="0" required>
+
+            <label>Observer name</label>
+            <input type="text" id="observer" required>
+
+            <button type="submit">Submit Observation</button>
+        </form>
+
+        <p id="message" role="status"></p>
+    </section>
+
+    <section class="panel">
+        <h2>Recent Observations</h2>
+
+        <input type="text" id="speciesFilter"
+               placeholder="Enter species name">
+
+        <button id="filterButton">Filter</button>
+        <button id="resetButton">Show All</button>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Species</th>
+                        <th>Site</th>
+                        <th>Date</th>
+                        <th>Count</th>
+                        <th>Observer</th>
+                    </tr>
+                </thead>
+                <tbody id="observations"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

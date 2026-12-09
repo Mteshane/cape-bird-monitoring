@@ -1,0 +1,101 @@
+observation_id,species_name,site,observation_date,bird_count,observer
+1,Cape Sparrow,Mowbray,2026-11-24,36,Observer B
+2,Cape Weaver,Newlands,2026-11-24,14,Observer E
+3,Cape Sparrow,Woodstock,2026-11-02,4,Observer A
+4,Cape Weaver,Kirstenbosch,2026-11-17,4,Observer E
+5,Cape Weaver,Woodstock,2026-11-08,58,Observer E
+6,African Penguin,Mowbray,2026-11-25,21,Observer D
+7,Hartlaub’s Gull,Muizenberg,2026-11-05,28,Observer C
+8,Cape Sparrow,Rondebosch,2026-11-13,13,Observer C
+9,Hartlaub’s Gull,Muizenberg,2026-11-26,6,Observer D
+10,Cape Bulbul,Rondebosch,2026-11-30,49,Observer A
+11,Cape Bulbul,Muizenberg,2026-11-27,47,Observer E
+12,Cape Weaver,Rondebosch,2026-11-02,30,Observer C
+13,Cape Sparrow,Kirstenbosch,2026-11-28,13,Observer D
+14,African Penguin,Observatory,2026-11-21,47,Observer B
+15,Hartlaub’s Gull,Simon’s Town,2026-11-07,35,Observer A
+16,Southern Double-collared Sunbird,Newlands,2026-11-18,32,Observer B
+17,Egyptian Goose,Woodstock,2026-11-09,29,Observer C
+18,African Fish Eagle,Kirstenbosch,2026-11-27,5,Observer C
+19,Cape Robin-Chat,Muizenberg,2026-11-03,28,Observer E
+20,Hartlaub’s Gull,Kirstenbosch,2026-11-21,64,Observer D
+21,Egyptian Goose,Newlands,2026-11-09,18,Observer B
+22,Cape Bulbul,Muizenberg,2026-11-24,55,Observer E
+23,Cape Robin-Chat,Simon’s Town,2026-11-08,18,Observer E
+24,Egyptian Goose,Rondebosch,2026-11-25,7,Observer A
+25,Hadeda Ibis,Newlands,2026-11-26,55,Observer E
+26,Cape Sparrow,Woodstock,2026-11-13,60,Observer E
+27,African Penguin,Mowbray,2026-11-22,15,Observer E
+28,African Penguin,Simon’s Town,2026-11-04,38,Observer D
+29,Hadeda Ibis,Observatory,2026-11-01,34,Observer E
+30,Hadeda Ibis,Rondebosch,2026-11-28,39,Observer E
+31,Southern Double-collared Sunbird,Kirstenbosch,2026-11-05,48,Observer B
+32,Cape Bulbul,Mowbray,2026-11-20,42,Observer D
+33,African Fish Eagle,Rondebosch,2026-11-30,47,Observer C
+34,Cape Weaver,Mowbray,2026-11-08,11,Observer A
+35,Egyptian Goose,Rondebosch,2026-11-25,17,Observer B
+36,Egyptian Goose,Newlands,2026-11-09,55,Observer B
+37,Cape Bulbul,Kirstenbosch,2026-11-23,40,Observer D
+38,Hartlaub’s Gull,Observatory,2026-11-29,58,Observer A
+39,Cape Weaver,Kirstenbosch,2026-11-03,44,Observer A
+40,Southern Double-collared Sunbird,Kirstenbosch,2026-11-19,29,Observer A
+41,Cape Sparrow,Mowbray,2026-11-08,9,Observer A
+42,Hartlaub’s Gull,Rondebosch,2026-11-17,31,Observer C
+43,Egyptian Goose,Kirstenbosch,2026-11-18,17,Observer E
+44,Southern Double-collared Sunbird,Observatory,2026-11-08,61,Observer D
+45,Cape Weaver,Rondebosch,2026-11-04,56,Observer C
+46,Cape Robin-Chat,Woodstock,2026-11-15,7,Observer A
+47,African Fish Eagle,Woodstock,2026-11-24,44,Observer A
+48,Cape Weaver,Kirstenbosch,2026-11-07,58,Observer B
+49,Cape Robin-Chat,Newlands,2026-11-09,60,Observer B
+50,Cape Sparrow,Observatory,2026-11-26,13,Observer A
+51,Cape Bulbul,Mowbray,2026-11-03,31,Observer B
+52,Cape Robin-Chat,Observatory,2026-11-16,28,Observer D
+53,African Fish Eagle,Newlands,2026-11-13,1,Observer D
+54,African Penguin,Observatory,2026-11-10,55,Observer E
+55,Egyptian Goose,Newlands,2026-11-07,38,Observer B
+56,African Fish Eagle,Mowbray,2026-11-24,41,Observer A
+57,African Fish Eagle,Observatory,2026-11-17,21,Observer A
+58,Cape Bulbul,Rondebosch,2026-11-28,24,Observer A
+59,Southern Double-collared Sunbird,Rondebosch,2026-11-22,31,Observer D
+60,Cape Sparrow,Kirstenbosch,2026-11-19,6,Observer E
+61,Cape Sparrow,Woodstock,2026-11-22,41,Observer C
+62,Cape Weaver,Simon’s Town,2026-11-08,34,Observer D
+63,Hadeda Ibis,Muizenberg,2026-11-15,41,Observer A
+64,African Fish Eagle,Observatory,2026-11-20,13,Observer A
+65,Cape Bulbul,Kirstenbosch,2026-11-17,34,Observer B
+66,Hartlaub’s Gull,Rondebosch,2026-11-29,32,Observer C
+67,African Penguin,Newlands,2026-11-15,39,Observer E
+68,Cape Bulbul,Mowbray,2026-11-22,39,Observer A
+69,Hadeda Ibis,Muizenberg,2026-11-04,14,Observer E
+70,Hadeda Ibis,Muizenberg,2026-11-10,27,Observer C
+71,Cape Weaver,Muizenberg,2026-11-17,63,Observer C
+72,African Fish Eagle,Rondebosch,2026-11-21,55,Observer C
+73,African Fish Eagle,Mowbray,2026-11-11,17,Observer C
+74,Hadeda Ibis,Observatory,2026-11-18,55,Observer E
+75,African Fish Eagle,Rondebosch,2026-11-03,20,Observer E
+76,African Fish Eagle,Simon’s Town,2026-11-19,19,Observer D
+77,Hadeda Ibis,Mowbray,2026-11-10,47,Observer A
+78,Hartlaub’s Gull,Kirstenbosch,2026-11-22,32,Observer A
+79,Hartlaub’s Gull,Woodstock,2026-11-20,20,Observer B
+80,Hadeda Ibis,Newlands,2026-11-29,53,Observer A
+81,Hadeda Ibis,Simon’s Town,2026-11-26,53,Observer B
+82,African Penguin,Newlands,2026-11-26,14,Observer D
+83,African Fish Eagle,Observatory,2026-11-08,26,Observer D
+84,Hartlaub’s Gull,Muizenberg,2026-11-27,30,Observer B
+85,African Fish Eagle,Kirstenbosch,2026-11-13,43,Observer C
+86,Cape Sparrow,Muizenberg,2026-11-12,52,Observer E
+87,Hartlaub’s Gull,Mowbray,2026-11-04,34,Observer B
+88,Southern Double-collared Sunbird,Muizenberg,2026-11-02,14,Observer E
+89,Cape Robin-Chat,Simon’s Town,2026-11-24,41,Observer D
+90,Southern Double-collared Sunbird,Rondebosch,2026-11-13,25,Observer C
+91,African Fish Eagle,Woodstock,2026-11-01,26,Observer C
+92,Cape Robin-Chat,Rondebosch,2026-11-22,43,Observer E
+93,Hartlaub’s Gull,Rondebosch,2026-11-24,39,Observer E
+94,African Penguin,Woodstock,2026-11-11,52,Observer C
+95,Cape Bulbul,Newlands,2026-11-07,54,Observer D
+96,Hadeda Ibis,Muizenberg,2026-11-13,1,Observer C
+97,African Penguin,Kirstenbosch,2026-11-14,42,Observer D
+98,Egyptian Goose,Observatory,2026-11-22,28,Observer E
+99,Egyptian Goose,Newlands,2026-11-22,11,Observer C
+100,Cape Bulbul,Simon’s Town,2026-11-03,31,Observer C
